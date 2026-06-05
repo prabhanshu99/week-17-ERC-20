@@ -15,4 +15,4 @@ contract MyMintableToken is ERC20, Ownable {
     }
 }
 
-// Renounce ownship transfers the ownship to a new null address which we usually do to limit the supply for any token 
+// Renounce ownship transfers the ownership to a new null address which we usually do to limit the supply for any token 
